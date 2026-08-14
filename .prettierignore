@@ -1,0 +1,12 @@
+.DS_Store
+node_modules
+/build
+/.svelte-kit
+/.vercel
+/package-lock.json
+static/**
+src/lib/assets/**
+AGENTS.md
+CLAUDE.md
+.agents/**
+.claude/**

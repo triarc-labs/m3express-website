@@ -1,0 +1,12 @@
+.git
+.github
+.agents
+.claude
+.cursor
+.svelte-kit
+.vercel
+build
+node_modules
+AGENTS.md
+CLAUDE.md
+README.md

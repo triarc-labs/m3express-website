@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" type="image/x-icon" href="%sveltekit.assets%/favicon.ico" />
+    <link rel="icon" type="image/svg+xml" href="%sveltekit.assets%/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta http-equiv="Accept-CH" content="DPR,Width,Viewport-Width" />
+    <meta name="keywords" content="M3Express" />
+    <script
+      async
+      defer
+      data-domain="m3express.ch"
+      src="https://plausible.io/js/plausible.js"
+      type="application/javascript"
+    ></script>
+    <script
+      defer
+      data-domain="m3express.ch"
+      src="https://plausible.io/js/script.manual.js"
+      type="application/javascript"
+    ></script>
+    <script type="application/javascript">
+      window.plausible =
+        window.plausible ||
+        function () {
+          ;(window.plausible.q = window.plausible.q || []).push(arguments)
+        }
+    </script>
+
+    %sveltekit.head%
+  </head>
+  <body>
+    <div id="svelte">%sveltekit.body%</div>
+  </body>
+</html>
